@@ -1,0 +1,47 @@
+[
+    {
+        "year": "3rd",
+        "name": "Ananya Sharma",
+        "id": 1,
+        "cgpa": 8.5,
+        "department": "Computer Science",
+        "age": 20,
+        "email": "ananya@example.com"
+    },
+    {
+        "year": "4th",
+        "name": "Rahul Verma",
+        "id": 2,
+        "cgpa": 7.8,
+        "department": "Mechanical Engineering",
+        "age": 21,
+        "email": "rahul@example.com"
+    },
+    {
+        "year": "2nd",
+        "name": "Priya Singh",
+        "id": 3,
+        "cgpa": 8.9,
+        "department": "Electrical Engineering",
+        "age": 19,
+        "email": "priya@example.com"
+    },
+    {
+        "year": "4th",
+        "name": "Vikram Patel",
+        "id": 4,
+        "cgpa": 7.2,
+        "department": "Civil Engineering",
+        "age": 22,
+        "email": "vikram@example.com"
+    },
+    {
+        "year": "4th",
+        "name": "Vishnu",
+        "id": 5,
+        "cgpa": 7.5,
+        "department": "Mechanical Engineering",
+        "age": 22,
+        "email": "vishnu@example.com"
+    }
+]
